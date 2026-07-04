@@ -1,0 +1,11 @@
+{
+  "name": "email-bridge",
+  "description": "Remote control Claude Code via email — send tasks from your phone or any device and get results back to your inbox",
+  "version": "1.0.0",
+  "author": {
+    "name": "sunlau29"
+  },
+  "repository": "https://github.com/sunlau29/email-bridge",
+  "license": "MIT",
+  "keywords": ["email", "remote", "imap", "smtp", "bridge", "async"]
+}
